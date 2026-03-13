@@ -28,10 +28,5 @@ Simulates an ATM interface for bank accounts:
 
 ---
 
-## 🧑‍💻 Author
-Mohamed Ahmed
-
----
-
 ## 💻 Language
 C++
